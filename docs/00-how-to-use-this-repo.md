@@ -8,6 +8,7 @@ This repo is a toolbox, not a book.
 - Team busy but not moving? → `modules/03-clear-direction/templates/strategy-one-pager.md`
 - Reacting under stress? → `modules/04-leadership-range/templates/failure-modes-inventory.md`
 - Need resources/decisions? → `modules/05-managing-up/templates/unblocker-request.md`
+- Team adopting AI agents? → `modules/06-ai-native-teams/templates/team-ai-working-agreement.md`
 
 ## How to apply templates
 1. Copy a template into a doc where you actually work (Notion / Google Doc)

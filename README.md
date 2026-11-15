@@ -7,6 +7,7 @@ A practical, reusable toolkit for engineering managers:
 - Strategy that turns into action
 - Adaptive leadership range (avoid default failure modes)
 - High-impact managing up (get unblockers, decisions, support)
+- Leading teams that work with AI agents (ownership, pilots, guardrails, measurement)
 
 ## How to use
 1. Start with **docs/00-how-to-use-this-repo.md**
@@ -22,6 +23,9 @@ See **docs/01-weekly-rhythm.md**
 - `modules/03-clear-direction/` — strategy one-pager + action planning
 - `modules/04-leadership-range/` — failure modes + style selection + pre-mortems
 - `modules/05-managing-up/` — unblocker requests + updates + expectations
+- `modules/06-ai-native-teams/` — AI working agreement + pilot plan + agent guardrails + output signals
+
+Full list of templates: **docs/02-templates-index.md**
 
 ## License
 MIT (see LICENSE)

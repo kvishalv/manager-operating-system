@@ -16,3 +16,8 @@
 - What did you try?
 - What did you learn?
 - What would you do differently next time?
+
+## Working with AI agents
+- Which part of this did you do yourself, and which did the agent do?
+- Could you explain this change without the agent?
+- Where did the agent send you in the wrong direction? How did you notice?

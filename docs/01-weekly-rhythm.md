@@ -11,6 +11,7 @@
 ## 25 minutes: Direction
 - Are we closing the gap to goals?
 - Update strategy/action plan in small increments
+- AI check: where did agents save time, where did they cost time, is review the bottleneck?
 
 ## 10 minutes: Managing up
 - What unblocker only my manager can provide?

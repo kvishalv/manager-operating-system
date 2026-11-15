@@ -27,5 +27,7 @@ See **docs/01-weekly-rhythm.md**
 
 Full list of templates: **docs/02-templates-index.md**
 
+AI and teams, with sources (Nov 2026): **docs/03-ai-and-teams-2026.md**
+
 ## License
 MIT (see LICENSE)

@@ -33,3 +33,7 @@
 - AI pilot plan: `modules/06-ai-native-teams/templates/ai-pilot-plan.md`
 - Agent guardrails checklist: `modules/06-ai-native-teams/templates/agent-guardrails-checklist.md`
 - Measuring output with AI: `modules/06-ai-native-teams/templates/measuring-output-with-ai.md`
+- Delegation map: `modules/06-ai-native-teams/templates/delegation-map.md`
+- Agent context file: `modules/06-ai-native-teams/templates/agent-context-file.md`
+- Team shape and review capacity: `modules/06-ai-native-teams/templates/team-shape-and-review-capacity.md`
+- Growing engineers with agents: `modules/06-ai-native-teams/templates/growing-engineers-with-agents.md`

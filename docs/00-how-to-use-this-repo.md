@@ -9,6 +9,7 @@ This repo is a toolbox, not a book.
 - Reacting under stress? → `modules/04-leadership-range/templates/failure-modes-inventory.md`
 - Need resources/decisions? → `modules/05-managing-up/templates/unblocker-request.md`
 - Team adopting AI agents? → `modules/06-ai-native-teams/templates/team-ai-working-agreement.md`
+- Want the evidence first? → `docs/03-ai-and-teams-2026.md`
 
 ## How to apply templates
 1. Copy a template into a doc where you actually work (Notion / Google Doc)

@@ -13,6 +13,12 @@ Start here:
 - `templates/ai-pilot-plan.md` — check a tool against real work before the team depends on it
 - `templates/agent-guardrails-checklist.md` — for agents that take actions, not just suggest
 - `templates/measuring-output-with-ai.md` — signals that still mean something
+- `templates/delegation-map.md` — what to hand off fully, what to review, what to keep
+- `templates/agent-context-file.md` — the shared file agents read before every task
+- `templates/team-shape-and-review-capacity.md` — when review, not writing, is the bottleneck
+- `templates/growing-engineers-with-agents.md` — keep people learning when agents do the hard parts
+
+Background: `docs/03-ai-and-teams-2026.md` — what the labs' own teams show, and what to expect
 
 Examples:
 - `examples/ai-triage-pilot-example.md`
